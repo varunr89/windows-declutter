@@ -1,0 +1,7 @@
+# Ignore OS/editor junk
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.vs/
+.vscode/
